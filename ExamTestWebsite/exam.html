@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tech Skill Exams</title>
+    <link rel="stylesheet" href="exam.css" />
+  </head>
+  <body>
+    <header class="header">
+      <h1>Tech Skill Exams</h1>
+    </header>
+
+    <section id="examList">
+      <div class="filter-buttons">
+        <button class="filter-btn active" data-category="all">All</button>
+        <button class="filter-btn" data-category="java">Java</button>
+        <button class="filter-btn" data-category="python">Python</button>
+        <button class="filter-btn" data-category="cpp">C++</button>
+      </div>
+
+      <div class="exam-grid">
+        <div class="exam-card" data-category="java">
+          <h3>Java Basic</h3>
+          <p>Test your fundamental knowledge of Java syntax and variables.</p>
+          <button onclick="startExam('javaBasic')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="java">
+          <h3>Java Intermediate</h3>
+          <p>Practice object-oriented programming and collections.</p>
+          <button onclick="startExam('javaIntermediate')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="java">
+          <h3>Java Advanced</h3>
+          <p>Challenge streams, concurrency and advanced features.</p>
+          <button onclick="startExam('javaAdvanced')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="python">
+          <h3>Python Basic</h3>
+          <p>Start with Python syntax, loops and conditions.</p>
+          <button onclick="startExam('pythonBasic')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="python">
+          <h3>Python Intermediate</h3>
+          <p>Functions, dictionaries and data structures practice.</p>
+          <button onclick="startExam('pythonIntermediate')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="python">
+          <h3>Python Advanced</h3>
+          <p>Generators, decorators and object-oriented Python.</p>
+          <button onclick="startExam('pythonAdvanced')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="cpp">
+          <h3>C++ Basic</h3>
+          <p>Learn syntax, variables and loops.</p>
+          <button onclick="startExam('cppBasic')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="cpp">
+          <h3>C++ Intermediate</h3>
+          <p>Classes, pointers and references practice.</p>
+          <button onclick="startExam('cppIntermediate')">Take Exam</button>
+        </div>
+
+        <div class="exam-card" data-category="cpp">
+          <h3>C++ Advanced</h3>
+          <p>Templates, STL and advanced OOP.</p>
+          <button onclick="startExam('cppAdvanced')">Take Exam</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="examScreen" class="hidden">
+      <div class="exam-box">
+        <h2>Question <span id="questionNumber"></span>/10</h2>
+
+        <div class="progress-bar">
+          <div id="progressFill"></div>
+        </div>
+
+        <h3 id="questionText"></h3>
+
+        <div class="options">
+          <button class="option"></button>
+          <button class="option"></button>
+          <button class="option"></button>
+          <button class="option"></button>
+        </div>
+
+        <div class="navigation">
+          <button onclick="prevQuestion()">Previous</button>
+          <button onclick="nextQuestion()">Next</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="resultScreen" class="hidden">
+      <div id="resultBox"></div>
+    </section>
+
+    <script src="exam.js"></script>
+  </body>
+</html>
